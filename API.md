@@ -1,5 +1,5 @@
 **Classes** <br>
-* `WeightInitializer`
+* `WeightInitializer` 
 * `ActivationFunction`
 * `ForwardPropagation`
 * `BackPropagation`
