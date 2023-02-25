@@ -10,7 +10,7 @@
 
 * `radomInitializer(min_f = 0, max_f = 1.0)`
 
-Generate random number in range of given paramenter using basic calculation technique <br>
+#### Generate random number in range of given paramenter using basic calculation technique <br>
 **Arguments:** <br>
 >**_min_f_** (float) : The minimum value limit<br>
 >**_max_f_** (float) : The maximum value limit<be>
