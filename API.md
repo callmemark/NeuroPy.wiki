@@ -31,5 +31,10 @@
 * `ArrayMethods.matrixAddition`
 * `ArrayMethods.matrixSubtract`
 * `ArrayMethods.vectorSubtract`
+* `ArrayMethods.flatten`
+* `ArrayMethods.getShape`
+* `ArrayMethods.transpose`
+* `ArrayMethods.vectorSquare`
+* `ArrayMethods.vectorScalarMultiply`
 
 
