@@ -36,5 +36,17 @@
 * `ArrayMethods.transpose`
 * `ArrayMethods.vectorSquare`
 * `ArrayMethods.vectorScalarMultiply`
+* `Array.transpose`
+* `Array.getShape`
+* `Array.multiply`
+* `Array.add`
+* `Array.subtract`
+* `Array.sum`
+* `Array.min`
+* `Array.max`
+* `Array.mean`
+* `Array.squared`
+* `Array.std`
+* `Array.addArray`
 
 
