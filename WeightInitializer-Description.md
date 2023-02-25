@@ -8,9 +8,9 @@
 
 ### Methods
 
-* `radomInitializer(min_f = 0, max_f = 1.0)`
+##### `radomInitializer(min_f = 0, max_f = 1.0)`
 
-#### Generate random number in range of given paramenter using basic calculation technique <br>
+Generate random number in range of given paramenter using basic calculation technique <br>
 **Arguments:** <br>
 >**_min_f_** (float) : The minimum value limit<br>
 >**_max_f_** (float) : The maximum value limit<be>
@@ -20,7 +20,7 @@
 
 ***
 
-* `NormalizedXavierWeightInitializer(col_size, n_of_preceding_nodes, n_of_proceding_node)`
+##### `NormalizedXavierWeightInitializer(col_size, n_of_preceding_nodes, n_of_proceding_node)`
 
 Generate random numbers using Xavier weight initializer <br>
 **Arguments:** <br>
